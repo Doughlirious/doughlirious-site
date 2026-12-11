@@ -4,161 +4,102 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>doughlirious. | bakery &amp; events · Western Pennsylvania</title>
-<meta name="description" content="Doughlirious is a boutique bakery and events brand in Western Pennsylvania. Ridiculously good cookies, dreamy cinnamon rolls, surprise gifting and cookie bars for your celebrations. Coming soon.">
+<meta name="description" content="Doughlirious is a boutique bakery and events brand in Western Pennsylvania. Signature cookies, cinnamon rolls, the A Little Birdie Told Me surprise gifting experience, and cookie bars for your celebrations. Coming soon.">
 <meta property="og:title" content="doughlirious. | bakery &amp; events">
 <meta property="og:description" content="Things are about to get a little doughlirious. Boutique bakery &amp; events, coming soon to Western Pennsylvania.">
-<meta property="og:image" content="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=1200&h=630&fit=crop&q=80">
 <meta property="og:type" content="website">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:opsz,wght,SOFT,WONK@9..144,700..900,100,1&family=Sacramento&display=swap" rel="stylesheet">
 <style>
+/* VOICE: playful, polished, welcoming. IDEA: the site is the brand's stationery set: badges, tags, stamps, ribbon.
+   PICTURE: brand elements only (scalloped d. badge, stamp logo, gingham, bow, the Birdie). No food photos.
+   COLOUR: butter, cocoa, sage, cream. TYPE: chunky soft serif + script accent + clean sans. */
 :root{
   color-scheme:light;
-  --butter:#FFF1C9; --butter-soft:#FFF7DE; --cocoa:#4B2E24; --cocoa-soft:#7A5A4E;
-  --sage:#C3C99D; --sage-deep:#A9B07E; --cream:#FFF8EE; --line:#EADBC4;
+  --butter:#FFF1C9; --butter-deep:#FFE7A6; --cocoa:#4B2E24; --cocoa-soft:#7A5A4E;
+  --sage:#C3C99D; --sage-deep:#A9B07E; --cream:#FFF8EE; --line:#EADBC4; --sky:#AFD3EE;
   --serif:'Fraunces',Georgia,serif; --script:'Sacramento',cursive; --sans:'DM Sans',system-ui,sans-serif;
 }
-*{box-sizing:border-box}
+*{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{margin:0;background:var(--cream);color:var(--cocoa);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:clip}
-img{max-width:100%;height:auto;display:block}
+body{margin:0;background:var(--cream);color:var(--cocoa);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+svg{display:block}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
 .serif{font-family:var(--serif);font-variation-settings:"SOFT" 100,"WONK" 1;font-weight:900;letter-spacing:-.02em}
 .script{font-family:var(--script);font-weight:400;line-height:1}
-.eyebrow{font-size:12px;font-weight:700;letter-spacing:.28em;text-transform:uppercase}
-.heart{display:inline-block;width:.9em;height:.9em;vertical-align:-.08em}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:15px 28px;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;border:2px solid var(--cocoa);transition:transform .15s ease,background .15s ease,color .15s ease;cursor:pointer}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.26em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:15px 28px;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;border:2px solid var(--cocoa);transition:transform .15s ease,background .15s ease;cursor:pointer;min-height:48px}
 .btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--sage-deep);outline-offset:3px}
 .btn-dark{background:var(--cocoa);color:var(--cream)}
 .btn-dark:hover{background:#5d3a2e}
 .btn-light{background:var(--cream);color:var(--cocoa)}
-.btn-light:hover{background:#fff}
-
-/* top bar + header */
-.topbar{background:var(--cocoa);color:var(--cream);text-align:center;font-size:12px;letter-spacing:.2em;text-transform:uppercase;padding:10px 16px}
-header{position:sticky;top:0;z-index:20;background:rgba(255,248,238,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:84px}
-.logo{display:inline-flex;flex-direction:column;align-items:center;line-height:1}
-.logo .word{position:relative;font-size:34px}
-.logo .word svg{position:absolute;right:-6px;top:-14px;width:18px;height:18px}
-.logo small{font-family:var(--sans);font-size:9px;font-weight:700;letter-spacing:.42em;margin-top:6px;padding-left:.42em}
-.menu{display:flex;align-items:center;gap:34px;font-size:14px;font-weight:500}
-.menu a:not(.btn):hover{text-decoration:underline;text-underline-offset:6px}
-.menu .btn{padding:12px 22px}
-.burger{display:none;background:none;border:0;font-size:28px;color:var(--cocoa);cursor:pointer;padding:6px}
-
-/* hero */
-.hero{background:var(--butter)}
-.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center;padding-top:56px;padding-bottom:64px}
-.hero h1{font-size:clamp(40px,4.6vw,66px);line-height:1;margin:20px 0 14px}
-.hero .script{font-size:clamp(34px,3.4vw,46px);display:flex;align-items:center;gap:10px}
-.hero p{max-width:470px;font-size:17px;margin:18px 0 30px;color:var(--cocoa-soft)}
-.actions{display:flex;flex-wrap:wrap;gap:14px}
-.hero-photo{position:relative}
-.hero-photo img{width:100%;aspect-ratio:1/1;max-height:560px;object-position:center 40%;object-fit:cover;border-radius:220px 220px 28px 28px;box-shadow:0 24px 50px rgba(75,46,36,.18)}
-.sticker{position:absolute;left:-34px;bottom:40px;background:var(--sage);border-radius:22px;padding:22px 26px;transform:rotate(-4deg);box-shadow:0 12px 28px rgba(75,46,36,.15);text-align:center;max-width:220px}
-.sticker .serif{font-size:22px;line-height:1.1;display:block}
-.sticker .script{font-size:28px}
-
-/* marquee */
-.marquee{background:var(--sage);overflow:hidden;border-top:2px solid var(--cocoa);border-bottom:2px solid var(--cocoa)}
-.marquee .track{display:flex;width:max-content;animation:scroll 32s linear infinite}
-.marquee span{font-family:var(--serif);font-variation-settings:"SOFT" 100,"WONK" 1;font-weight:800;font-size:26px;white-space:nowrap;padding:14px 0}
-@keyframes scroll{to{transform:translateX(-50%)}}
-
-/* sections */
-section{padding:100px 0}
-.head{text-align:center;max-width:640px;margin:0 auto 54px}
-.head h2{font-size:clamp(40px,5vw,64px);line-height:1.02;margin:14px 0 14px}
+section{padding:96px 0}
+.head{text-align:center;max-width:660px;margin:0 auto 52px}
+.head h2{font-size:clamp(38px,5vw,60px);line-height:1.04;margin:14px 0;text-wrap:balance}
 .head p{color:var(--cocoa-soft);font-size:17px;margin:0}
-
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-.card{background:#fff;border:1px solid var(--line);border-radius:26px;padding:16px 16px 26px;transition:transform .2s ease,box-shadow .2s ease}
-.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(75,46,36,.12)}
-.card img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:180px 180px 16px 16px}
-.card h3{font-size:28px;line-height:1.1;margin:22px 8px 8px}
-.card p{margin:0 8px;color:var(--cocoa-soft);font-size:15px}
-
-.gingham{height:34px;background-color:var(--cream);
-  background-image:linear-gradient(90deg,rgba(169,176,126,.55) 50%,transparent 50%),linear-gradient(rgba(169,176,126,.55) 50%,transparent 50%);
-  background-size:34px 34px}
-.stripes{height:14px;background:repeating-linear-gradient(90deg,var(--butter) 0 14px,var(--cream) 14px 28px)}
-
-/* gifting */
-.gifting{background:var(--butter-soft)}
-.gifting .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
-.gift-photo{position:relative}
-.gift-photo img{width:100%;aspect-ratio:4/5;max-height:620px;object-fit:cover;border-radius:28px}
-.badge{position:absolute;right:-16px;top:-26px;width:128px;height:128px;border-radius:50%;background:var(--butter);border:3px dashed var(--sage-deep);display:grid;place-items:center;box-shadow:0 10px 24px rgba(75,46,36,.12)}
-.gifting h2{margin:14px 0 6px;font-size:clamp(52px,6vw,78px);line-height:.95}
-.gifting .sub{font-size:13px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;margin:12px 0 22px}
-.gifting p{color:var(--cocoa-soft);font-size:17px;max-width:500px}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 32px;padding:0;list-style:none}
-.chips li{background:var(--sage);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:500}
-
-/* events */
-.events{background-color:var(--cream);background-image:radial-gradient(rgba(75,46,36,.13) 1.6px,transparent 1.6px);background-size:26px 26px}
-.events .card{background:var(--cream)}
-.center{text-align:center;margin-top:48px}
-
-/* signup */
-.signup{background:var(--sage);text-align:center}
-.signup h2{font-size:clamp(44px,5.4vw,68px);margin:14px 0 12px;line-height:1}
-.signup p{max-width:520px;margin:0 auto 30px;font-size:17px}
-.form-box{max-width:520px;margin:0 auto}
-.form-box iframe{width:100%;height:300px;border:0;display:block;background:transparent;color-scheme:light}
-
-/* footer */
-footer{background:var(--cocoa);color:var(--cream);text-align:center;padding:70px 0 34px}
-footer .logo .word{font-size:clamp(40px,11vw,64px)}
-footer .logo .word svg{width:28px;height:28px;top:-22px;right:-10px}
-footer .logo small{font-size:12px}
-footer .script{font-size:clamp(32px,8vw,40px);margin:26px 0 26px;color:var(--butter)}
-.flinks{display:flex;justify-content:center;gap:30px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;flex-wrap:wrap}
-.flinks a:hover{text-decoration:underline;text-underline-offset:6px}
-.fine{margin-top:40px;padding-top:22px;border-top:1px solid rgba(255,248,238,.18);font-size:13px;opacity:.8;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-
-/* mobile */
-@media (max-width:900px){
-  .hero .wrap,.gifting .wrap{grid-template-columns:1fr;gap:44px}
-  .hero .wrap{padding-top:48px;padding-bottom:64px}
-  .hero-photo{max-width:440px;margin:0 auto;width:100%}
-  .sticker{left:-10px;bottom:24px}
-  .gift-photo{max-width:440px;margin:0 auto;width:100%}
-  .badge{right:-8px;top:-18px;width:104px;height:104px}
-  .cards{grid-template-columns:1fr;max-width:420px;margin:0 auto}
-  section{padding:76px 0}
-  .burger{display:block}
-  .menu{display:none;position:absolute;top:84px;left:0;right:0;flex-direction:column;gap:22px;background:var(--cream);padding:28px 24px 34px;border-bottom:1px solid var(--line)}
-  .menu.open{display:flex}
-  .topbar{font-size:10px;letter-spacing:.14em}
-  .fine{justify-content:center}
-}
-@media (prefers-reduced-motion:reduce){.marquee .track{animation:none}.btn,.card{transition:none}}
+.ging{background-color:var(--cream);background-image:linear-gradient(90deg,rgba(169,176,126,.5) 50%,transparent 50%),linear-gradient(rgba(169,176,126,.5) 50%,transparent 50%);background-size:30px 30px}
+.stripe{background:repeating-linear-gradient(90deg,var(--butter-deep) 0 16px,var(--cream) 16px 32px)}
+.dots{background-color:var(--cream);background-image:radial-gradient(rgba(75,46,36,.16) 1.6px,transparent 1.7px);background-size:22px 22px}
+.band{height:30px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="heart" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.3-9.6C1.5 7.5 3.6 4 7 4c2.1 0 3.6 1.2 5 3 1.4-1.8 2.9-3 5-3 3.4 0 5.5 3.5 4.3 6.9-1.8 5-9.3 9.6-9.3 9.6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="scallop" viewBox="0 0 100 100"><g fill="currentColor"><circle cx="50" cy="50" r="38"/><circle cx="86" cy="50" r="13"/><circle cx="79.1" cy="71.2" r="13"/><circle cx="61.1" cy="84.2" r="13"/><circle cx="38.9" cy="84.2" r="13"/><circle cx="20.9" cy="71.2" r="13"/><circle cx="14" cy="50" r="13"/><circle cx="20.9" cy="28.8" r="13"/><circle cx="38.9" cy="15.8" r="13"/><circle cx="61.1" cy="15.8" r="13"/><circle cx="79.1" cy="28.8" r="13"/></g></symbol>
+  <symbol id="bow" viewBox="0 0 120 70"><g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M60 30 C45 8 12 4 10 22 C8 40 42 38 60 30Z"/><path d="M60 30 C75 8 108 4 110 22 C112 40 78 38 60 30Z"/><path d="M57 33 C50 44 40 56 30 64"/><path d="M63 33 C70 44 80 56 90 64"/><ellipse cx="60" cy="31" rx="5" ry="6"/></g></symbol>
+  <symbol id="birdie" viewBox="0 0 120 112">
+    <path d="M20 66 C6 62 2 50 4 42 C14 48 22 52 30 58Z" fill="var(--sky)" stroke="#4B2E24" stroke-width="3" stroke-linejoin="round"/>
+    <ellipse cx="56" cy="68" rx="36" ry="28" fill="var(--sky)" stroke="#4B2E24" stroke-width="3"/>
+    <path d="M42 70 C50 84 66 84 72 72" fill="none" stroke="#4B2E24" stroke-width="3" stroke-linecap="round"/>
+    <path d="M90 60 L106 64 L90 70Z" fill="#F4C25A" stroke="#4B2E24" stroke-width="2.6" stroke-linejoin="round"/>
+    <circle cx="78" cy="56" r="3.6" fill="#4B2E24"/>
+    <circle cx="70" cy="64" r="4" fill="#F3B9B1" opacity=".7"/>
+    <path d="M50 95 v10 M62 95 v10 M46 106 h8 M58 106 h8" stroke="#4B2E24" stroke-width="3" stroke-linecap="round"/>
+    <path d="M44 40 h30 v-8 h-30z" fill="#fff" stroke="#4B2E24" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M44 32 C30 30 30 12 44 12 C46 2 62 0 66 8 C76 2 88 12 80 24 C78 28 74 30 74 32Z" fill="#fff" stroke="#4B2E24" stroke-width="3" stroke-linejoin="round"/>
+  </symbol>
 </svg>
 
+<!-- top bar + header -->
+<style>
+.topbar{background:var(--cocoa);color:var(--cream);text-align:center;font-size:12px;letter-spacing:.2em;text-transform:uppercase;padding:10px 16px}
+header{position:sticky;top:0;z-index:20;background:rgba(255,248,238,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:84px}
+.logo{display:inline-flex;flex-direction:column;align-items:center;line-height:1}
+.logo .word{position:relative;font-size:34px}
+.logo .word svg{position:absolute;right:-8px;top:-15px;width:19px;height:19px}
+.logo small{font-family:var(--sans);font-size:9px;font-weight:700;letter-spacing:.42em;margin-top:6px;padding-left:.42em}
+.menu{display:flex;align-items:center;gap:32px;font-size:14px;font-weight:500}
+.menu a:not(.btn):hover{text-decoration:underline;text-underline-offset:6px}
+.menu .btn{padding:12px 22px}
+.burger{display:none;background:none;border:0;font-size:28px;color:var(--cocoa);cursor:pointer;padding:6px 10px;min-height:44px}
+@media (max-width:900px){
+  .burger{display:block}
+  .menu{display:none;position:absolute;top:84px;left:0;right:0;flex-direction:column;gap:22px;background:var(--cream);padding:28px 24px 34px;border-bottom:1px solid var(--line)}
+  .menu.open{display:flex}
+  .topbar{font-size:10px;letter-spacing:.14em}
+}
+</style>
 <div class="topbar">♡ something sweet is coming · boutique bakery &amp; events ♡</div>
-
 <header>
   <div class="wrap nav">
     <a href="#top" class="logo" aria-label="doughlirious. bakery and events, home">
       <span class="word serif">doughlirious.<svg><use href="#heart"/></svg></span>
       <small>BAKERY &amp; EVENTS</small>
     </a>
-    <button class="burger" aria-label="Open menu" aria-expanded="false" onclick="const m=document.getElementById('menu');const o=m.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
-    <nav class="menu" id="menu" onclick="if(event.target.tagName==='A'){this.classList.remove('open')}">
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav class="menu" id="menu">
       <a href="#bakeshop">The Bakeshop</a>
-      <a href="#gifting">Gifting</a>
+      <a href="#gifting">Birdie Gifting</a>
       <a href="#events">Events</a>
+      <a href="#goods">Goods</a>
       <a href="#signup" class="btn btn-dark">Order up ♡</a>
     </nav>
   </div>
@@ -166,27 +107,90 @@ footer .script{font-size:clamp(32px,8vw,40px);margin:26px 0 26px;color:var(--but
 
 <main id="top">
 
-<section class="hero" style="padding:0">
+<!-- hero -->
+<style>
+.hero{background:var(--butter);padding:0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;padding-top:64px;padding-bottom:72px}
+.hero h1{font-size:clamp(40px,4.8vw,68px);line-height:1;margin:18px 0 14px;text-wrap:balance}
+.hero .tag{font-size:clamp(32px,3.2vw,44px);display:flex;align-items:center;gap:10px}
+.hero .tag svg{width:28px;height:28px;flex:none}
+.hero p{max-width:470px;font-size:17px;margin:18px 0 30px;color:var(--cocoa-soft)}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+.art{position:relative;aspect-ratio:1/1;max-width:500px;width:100%;margin-left:auto}
+.art .g{position:absolute;left:4%;top:10%;width:62%;height:62%;border-radius:28px;transform:rotate(-7deg);box-shadow:0 18px 40px rgba(75,46,36,.12)}
+.art .badge{position:absolute;left:18%;top:16%;width:66%;color:var(--cream);filter:drop-shadow(0 18px 26px rgba(75,46,36,.16))}
+.art .badge b{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(70px,10vw,128px);color:var(--cocoa);padding-bottom:4%}
+.art .stamp{position:absolute;right:0;top:0;width:34%;animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.art .bow{position:absolute;left:2%;bottom:24%;width:24%;color:var(--cocoa);transform:rotate(-12deg)}
+.art .card{position:absolute;right:4%;bottom:4%;background:var(--sage);border-radius:22px;padding:18px 24px 14px;transform:rotate(4deg);box-shadow:0 14px 30px rgba(75,46,36,.15);text-align:center}
+.art .card .script{font-size:30px;display:block}
+.art .card .serif{font-size:26px;display:block;line-height:1}
+.art .card svg{width:20px;height:20px;margin:6px auto 0}
+.art .h1,.art .h2{position:absolute;color:var(--cocoa)}
+.art .h1{left:56%;top:4%;width:26px;height:26px;transform:rotate(12deg)}
+.art .h2{left:8%;top:78%;width:20px;height:20px;transform:rotate(-14deg)}
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:36px;padding-top:44px;padding-bottom:56px}
+  .art{margin:0 auto;max-width:420px}
+}
+</style>
+<section class="hero">
   <div class="wrap">
     <div>
       <div class="eyebrow">baked with love ♡ made to share</div>
       <h1 class="serif">things are about to get a little doughlirious.</h1>
-      <div class="script">doughliriously good. freshly baked. <svg class="heart" style="width:30px;height:30px"><use href="#heart"/></svg></div>
+      <div class="script tag">doughliriously good. freshly baked. <svg><use href="#heart"/></svg></div>
       <p>Ridiculously good cookies, dreamy cinnamon rolls, and little sweet moments worth celebrating. Welcome to your new favorite bakery.</p>
       <div class="actions">
         <a href="#bakeshop" class="btn btn-dark">Explore the bakeshop</a>
         <a href="#events" class="btn btn-light">Plan something sweet</a>
       </div>
     </div>
-    <div class="hero-photo">
-      <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=1100&h=1375&fit=crop&q=80" alt="Freshly baked chocolate chip cookies" width="1100" height="1375">
-      <div class="sticker"><span class="serif">freshly baked. always worth it.</span><span class="script">♡</span></div>
+    <div class="art" aria-hidden="true">
+      <div class="g ging"></div>
+      <div class="badge"><svg viewBox="0 0 100 100"><use href="#scallop"/></svg><b class="serif">d.</b></div>
+      <svg class="stamp" viewBox="0 0 160 160">
+        <defs><path id="ring" d="M80 80 m-58 0 a58 58 0 1 1 116 0 a58 58 0 1 1 -116 0"/></defs>
+        <circle cx="80" cy="80" r="76" fill="#FFF8EE" stroke="#4B2E24" stroke-width="3"/>
+        <circle cx="80" cy="80" r="44" fill="none" stroke="#4B2E24" stroke-width="1.5"/>
+        <text font-family="DM Sans, sans-serif" font-weight="700" font-size="13" letter-spacing="3.2" fill="#4B2E24"><textPath href="#ring">DOUGHLIRIOUS · BAKERY &amp; EVENTS ·</textPath></text>
+        <text x="80" y="95" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="900" font-size="44" fill="#4B2E24">d.</text>
+      </svg>
+      <svg class="bow" viewBox="0 0 120 70"><use href="#bow"/></svg>
+      <div class="card"><span class="script">get</span><span class="serif">doughlirious.</span><svg><use href="#heart"/></svg></div>
+      <svg class="h1"><use href="#heart"/></svg>
+      <svg class="h2"><use href="#heart"/></svg>
     </div>
   </div>
 </section>
 
+<!-- strip -->
+<style>
+.marquee{background:var(--sage);overflow:hidden;border-top:2px solid var(--cocoa);border-bottom:2px solid var(--cocoa)}
+.marquee .track{display:flex;width:max-content;animation:scroll 34s linear infinite}
+.marquee span{font-family:var(--serif);font-variation-settings:"SOFT" 100,"WONK" 1;font-weight:800;font-size:24px;white-space:nowrap;padding:13px 0}
+@keyframes scroll{to{transform:translateX(-50%)}}
+</style>
 <div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
 
+<!-- bakeshop -->
+<style>
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.card2{background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;transition:transform .2s ease,box-shadow .2s ease}
+.card2:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(75,46,36,.12)}
+.panel{height:210px;display:grid;place-items:center;position:relative;border-bottom:1px solid var(--line)}
+.emblem{position:relative;width:132px;height:132px;color:var(--cream);filter:drop-shadow(0 10px 16px rgba(75,46,36,.14))}
+.emblem>svg{width:100%;height:100%}
+.emblem .in{position:absolute;inset:0;display:grid;place-items:center;color:var(--cocoa);text-align:center}
+.emblem .in svg{width:46px;height:46px}
+.emblem.sage{color:var(--sage)} .emblem.butter{color:var(--butter-deep)}
+.card2 .body{padding:24px 26px 28px}
+.card2 h3{font-size:28px;line-height:1.1;margin:0 0 8px}
+.card2 p{margin:0;color:var(--cocoa-soft);font-size:15px}
+.soon{display:inline-block;margin-top:14px;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;background:var(--butter);border-radius:999px;padding:5px 12px}
+@media (max-width:900px){.cards{grid-template-columns:1fr;max-width:440px;margin:0 auto}section{padding:72px 0}}
+</style>
 <section id="bakeshop">
   <div class="wrap">
     <div class="head">
@@ -195,68 +199,106 @@ footer .script{font-size:clamp(32px,8vw,40px);margin:26px 0 26px;color:var(--but
       <p>Our bakery favorites, made for the first bite, the last crumb, and everything in between.</p>
     </div>
     <div class="cards">
-      <article class="card">
-        <img src="https://images.unsplash.com/photo-1557310717-d6bea9f36682?w=800&h=800&fit=crop&q=80" alt="A stack of chocolate chip cookies" loading="lazy" width="800" height="800">
-        <h3 class="serif">signature cookies.</h3>
-        <p>Soft centers, golden edges, and flavors you'll think about later.</p>
+      <article class="card2">
+        <div class="panel stripe"><div class="emblem"><svg viewBox="0 0 100 100"><use href="#scallop"/></svg><div class="in serif" style="font-size:46px">d.</div></div></div>
+        <div class="body"><h3 class="serif">signature cookies.</h3><p>Soft centers, golden edges, and flavors you'll think about later.</p></div>
       </article>
-      <article class="card">
-        <img src="https://images.unsplash.com/photo-1585190775852-3e6bb2b80184?w=800&h=800&fit=crop&q=80" alt="Cinnamon rolls with icing" loading="lazy" width="800" height="800">
-        <h3 class="serif">cinnamon rolls.</h3>
-        <p>Swirled, fluffy, and finished with the kind of frosting dreams are made of.</p>
+      <article class="card2">
+        <div class="panel ging"><div class="emblem"><svg viewBox="0 0 100 100"><use href="#scallop"/></svg><div class="in"><svg><use href="#heart"/></svg></div></div></div>
+        <div class="body"><h3 class="serif">cinnamon rolls.</h3><p>Swirled, fluffy, and finished with the kind of frosting dreams are made of.</p></div>
       </article>
-      <article class="card">
-        <img src="https://images.unsplash.com/photo-1554175231-8367073ba4e3?w=800&h=800&fit=crop&q=80" alt="A box of assorted cookies" loading="lazy" width="800" height="800">
-        <h3 class="serif">the sweet collections.</h3>
-        <p>Beautifully boxed favorites for gifting, gathering, and celebrating.</p>
+      <article class="card2">
+        <div class="panel" style="background:var(--sage)"><div class="emblem butter"><svg viewBox="0 0 100 100"><use href="#scallop"/></svg><div class="in"><div><div class="eyebrow" style="font-size:9px;letter-spacing:.3em">the</div><div class="serif" style="font-size:19px;line-height:1">doughlirious</div><div class="eyebrow" style="font-size:12px">drop</div></div></div></div></div>
+        <div class="body"><h3 class="serif">the doughlirious drop.</h3><p>Limited flavors, here for a short time. Sweet list members hear about every drop first.</p><span class="soon">launching soon</span></div>
       </article>
     </div>
   </div>
 </section>
 
-<div class="gingham" aria-hidden="true"></div>
+<div class="band ging" aria-hidden="true"></div>
 
+<!-- gifting -->
+<style>
+.gifting{background:var(--butter)}
+.gift-top{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.birdie{position:relative;max-width:440px;width:100%;margin:0 auto;aspect-ratio:1/1;color:var(--cream);filter:drop-shadow(0 18px 30px rgba(75,46,36,.14))}
+.birdie>svg{width:100%;height:100%}
+.birdie .in{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12%}
+.birdie .in .bird{width:34%;height:auto;margin-bottom:4px}
+.birdie .in .script{font-size:clamp(30px,3.4vw,46px);color:var(--cocoa)}
+.birdie .in .bowg{width:26%;color:var(--sage-deep);margin:4px 0}
+.birdie .in .eyebrow{color:var(--cocoa);font-size:11px;letter-spacing:.24em;line-height:1.7}
+.gift-copy p.lead{font-family:var(--script);font-size:34px;line-height:1.15;margin:10px 0 14px}
+.gift-copy p{color:var(--cocoa-soft);font-size:17px;max-width:520px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:26px 0 30px;padding:0;list-style:none}
+.steps li{background:var(--cream);border-radius:18px;padding:16px 16px 18px;border:1px solid var(--line)}
+.steps svg{width:26px;height:26px;margin-bottom:8px}
+.steps b{display:block;font-family:var(--serif);font-variation-settings:"SOFT" 100;font-weight:800;font-size:19px;line-height:1.15}
+.steps span{font-size:14px;color:var(--cocoa-soft)}
+.tags{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px 4px 20px;margin-top:40px}
+.tagc{flex:0 0 176px;scroll-snap-align:start;position:relative;background:var(--cream);border:2px solid var(--sage);border-radius:22px 22px 18px 18px;padding:38px 16px 20px;text-align:center;box-shadow:0 10px 22px rgba(75,46,36,.08)}
+.tagc:nth-child(even){transform:rotate(2deg)} .tagc:nth-child(odd){transform:rotate(-2deg)}
+.tagc::before{content:"";position:absolute;top:12px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--butter);border:2px solid var(--sage-deep)}
+.tagc::after{content:"";position:absolute;top:-30px;left:50%;width:2px;height:44px;margin-left:-1px;background:var(--sage-deep)}
+.tagc .eyebrow{font-size:10px;letter-spacing:.2em;display:block;margin-bottom:8px}
+.tagc .script{font-size:24px;line-height:1.05}
+.tagc svg{width:18px;height:18px;margin:10px auto 0}
+.giftcta{display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+.giftcta small{color:var(--cocoa-soft);font-size:14px}
+@media (max-width:900px){.gift-top{grid-template-columns:1fr;gap:40px}.steps{grid-template-columns:1fr}.birdie{max-width:360px}}
+</style>
 <section class="gifting" id="gifting">
   <div class="wrap">
-    <div class="gift-photo">
-      <img src="https://images.unsplash.com/photo-1707944145479-12755f0434d8?w=1000&h=1250&fit=crop&q=80" alt="A sage green gift box tied with twine" loading="lazy" width="1000" height="1250">
-      <div class="badge" aria-hidden="true">
-        <svg width="82" height="82" viewBox="0 0 100 100">
-          <!-- little chef birdie -->
-          <ellipse cx="48" cy="62" rx="28" ry="22" fill="#A9CBE8" stroke="#4B2E24" stroke-width="2.5"/>
-          <path d="M24 60 q-14 -6 -16 -16 q12 2 20 10" fill="#A9CBE8" stroke="#4B2E24" stroke-width="2.5" stroke-linejoin="round"/>
-          <path d="M40 64 q10 10 22 2" fill="none" stroke="#4B2E24" stroke-width="2.5" stroke-linecap="round"/>
-          <path d="M74 56 l12 4 l-12 5 z" fill="#F2B84B" stroke="#4B2E24" stroke-width="2" stroke-linejoin="round"/>
-          <circle cx="63" cy="52" r="3" fill="#4B2E24"/>
-          <path d="M44 84 v8 M56 84 v8" stroke="#4B2E24" stroke-width="2.5" stroke-linecap="round"/>
-          <path d="M38 40 h28 v-6 h-28 z" fill="#fff" stroke="#4B2E24" stroke-width="2.5" stroke-linejoin="round"/>
-          <path d="M38 34 c-10 -2 -10 -16 0 -16 c2 -8 14 -10 18 -2 c8 -6 18 2 12 12 c-2 4 -6 6 -2 6" fill="#fff" stroke="#4B2E24" stroke-width="2.5" stroke-linejoin="round"/>
-          <path d="M84 34 c-4 -4 -10 0 -6 5 l6 6 l6 -6 c4 -5 -2 -9 -6 -5z" fill="none" stroke="#4B2E24" stroke-width="2"/>
-        </svg>
+    <div class="gift-top">
+      <div class="birdie">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#scallop"/></svg>
+        <div class="in">
+          <svg class="bird" viewBox="0 0 120 112" aria-hidden="true"><use href="#birdie"/></svg>
+          <div class="script">A Little Birdie Told Me…</div>
+          <svg class="bowg" viewBox="0 0 120 70" aria-hidden="true"><use href="#bow"/></svg>
+          <div class="eyebrow">a doughlirious<br>gifting experience</div>
+        </div>
+      </div>
+      <div class="gift-copy">
+        <div class="eyebrow">the surprise gifting experience</div>
+        <p class="lead">A thoughtful, surprise gifting experience by Doughlirious.</p>
+        <p>Perfect for birthdays, anniversaries, congratulations, thank yous, and just-because moments. A little birdie delivers the sweetness on your behalf.</p>
+        <ol class="steps">
+          <li><svg viewBox="0 0 100 100" style="color:var(--sage-deep)"><use href="#scallop"/></svg><b>pick the sweets.</b><span>Boxed favorites, made fresh.</span></li>
+          <li><svg viewBox="0 0 24 24"><use href="#heart"/></svg><b>pick the message.</b><span>Choose a tag for the moment.</span></li>
+          <li><svg viewBox="0 0 120 70"><use href="#bow"/></svg><b>a birdie delivers.</b><span>Tied with a bow and our Little Birdie tag.</span></li>
+        </ol>
+        <div class="giftcta"><a href="#signup" class="btn btn-dark">Send a little birdie</a><small>Gifting opens at launch. Join the sweet list to be first.</small></div>
       </div>
     </div>
-    <div>
-      <div class="eyebrow">the surprise gifting experience</div>
-      <h2 class="script">A Little Birdie Told Me…</h2>
-      <div class="sub">a doughlirious gifting experience</div>
-      <p>A thoughtful, surprise gifting experience by Doughlirious. Perfect for birthdays, anniversaries, congratulations, thank yous, and just-because moments. A little birdie delivers the sweetness on your behalf.</p>
-      <ul class="chips">
-        <li>♡ It's your birthday!</li>
-        <li>♡ Happy anniversary!</li>
-        <li>♡ Congratulations</li>
-        <li>♡ Thank you</li>
-        <li>♡ Thinking of you</li>
-        <li>♡ Just because</li>
-        <li>♡ New baby</li>
-      </ul>
-      <a href="#signup" class="btn btn-dark">Explore surprise gifting</a>
+    <div class="tags" role="list" aria-label="Gift tag messages">
+      <div class="tagc" role="listitem"><span class="eyebrow">birthday</span><span class="script">It's your birthday!</span><svg><use href="#heart"/></svg></div>
+      <div class="tagc" role="listitem"><span class="eyebrow">anniversary</span><span class="script">Happy anniversary!</span><svg><use href="#heart"/></svg></div>
+      <div class="tagc" role="listitem"><span class="eyebrow">congratulations</span><span class="script">You've got something to celebrate!</span><svg><use href="#heart"/></svg></div>
+      <div class="tagc" role="listitem"><span class="eyebrow">thank you</span><span class="script">You're so appreciated!</span><svg><use href="#heart"/></svg></div>
+      <div class="tagc" role="listitem"><span class="eyebrow">thinking of you</span><span class="script">You could use a little sweetness today!</span><svg><use href="#heart"/></svg></div>
+      <div class="tagc" role="listitem"><span class="eyebrow">just because</span><span class="script">Someone's thinking of you!</span><svg><use href="#heart"/></svg></div>
+      <div class="tagc" role="listitem"><span class="eyebrow">new baby</span><span class="script">Your nest just got a little fuller!</span><svg><use href="#heart"/></svg></div>
     </div>
   </div>
 </section>
 
-<div class="stripes" aria-hidden="true"></div>
+<div class="band stripe" aria-hidden="true" style="height:16px"></div>
 
-<section class="events" id="events">
+<!-- events -->
+<style>
+.events .card2{background:var(--cream)}
+.awn{width:150px;height:auto;filter:drop-shadow(0 10px 16px rgba(75,46,36,.14))}
+.inquire{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start;margin-top:72px;background:var(--butter);border-radius:32px;padding:44px;border:1px solid var(--line)}
+.inquire h3{font-size:clamp(34px,4vw,48px);line-height:1.05;margin:12px 0 14px}
+.inquire p{color:var(--cocoa-soft);font-size:17px;margin:0 0 18px}
+.inquire ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.inquire li{display:flex;gap:10px;align-items:flex-start}
+.inquire li svg{width:20px;height:20px;flex:none;margin-top:3px}
+.inquire iframe{width:100%;height:650px;border:0;display:block;background:transparent;color-scheme:light}
+@media (max-width:900px){.inquire{grid-template-columns:1fr;padding:28px 18px;gap:10px}.inquire iframe{height:780px}}
+</style>
+<section class="events dots" id="events">
   <div class="wrap">
     <div class="head">
       <div class="eyebrow">make it a moment</div>
@@ -264,32 +306,122 @@ footer .script{font-size:clamp(32px,8vw,40px);margin:26px 0 26px;color:var(--but
       <p>Thoughtful little details. Big, unforgettable impressions.</p>
     </div>
     <div class="cards">
-      <article class="card">
-        <img src="https://images.unsplash.com/photo-1561940329-7382e6704231?w=800&h=800&fit=crop&q=80" alt="A dessert table with pastel treats" loading="lazy" width="800" height="800">
-        <h3 class="serif">cookie bars.</h3>
-        <p>Curated cookie displays for showers, weddings, parties, and everything worth celebrating.</p>
+      <article class="card2">
+        <div class="panel stripe"><div class="emblem sage"><svg viewBox="0 0 100 100"><use href="#scallop"/></svg><div class="in"><svg><use href="#heart"/></svg></div></div></div>
+        <div class="body"><h3 class="serif">cookie bars.</h3><p>Curated cookie displays for showers, weddings, parties, and everything worth celebrating.</p></div>
       </article>
-      <article class="card">
-        <img src="https://images.unsplash.com/photo-1758369269288-dcffb0f788d5?w=800&h=800&fit=crop&crop=bottom&q=80" alt="A baker serving treats at a market stall" loading="lazy" width="800" height="800">
-        <h3 class="serif">pop-ups.</h3>
-        <p>Find our sweet little setup at local events and special collaborations.</p>
+      <article class="card2">
+        <div class="panel" style="background:var(--butter)">
+          <svg class="awn" viewBox="0 0 200 150" aria-hidden="true">
+            <g><rect x="10" y="20" width="180" height="56" fill="#FFF8EE" stroke="#4B2E24" stroke-width="3"/>
+            <g fill="#C3C99D"><rect x="10" y="20" width="22.5" height="56"/><rect x="55" y="20" width="22.5" height="56"/><rect x="100" y="20" width="22.5" height="56"/><rect x="145" y="20" width="22.5" height="56"/></g>
+            <g stroke="#4B2E24" stroke-width="3"><circle cx="21.25" cy="76" r="11.25" fill="#C3C99D"/><circle cx="43.75" cy="76" r="11.25" fill="#FFF8EE"/><circle cx="66.25" cy="76" r="11.25" fill="#C3C99D"/><circle cx="88.75" cy="76" r="11.25" fill="#FFF8EE"/><circle cx="111.25" cy="76" r="11.25" fill="#C3C99D"/><circle cx="133.75" cy="76" r="11.25" fill="#FFF8EE"/><circle cx="156.25" cy="76" r="11.25" fill="#C3C99D"/><circle cx="178.75" cy="76" r="11.25" fill="#FFF8EE"/></g>
+            <rect x="10" y="20" width="180" height="56" fill="none" stroke="#4B2E24" stroke-width="3"/>
+            <path d="M4 20 L100 4 L196 20Z" fill="#FFF8EE" stroke="#4B2E24" stroke-width="3" stroke-linejoin="round"/>
+            <rect x="24" y="96" width="152" height="46" rx="6" fill="#FFF8EE" stroke="#4B2E24" stroke-width="3"/>
+            <text x="100" y="126" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="900" font-size="22" fill="#4B2E24">doughlirious.</text></g>
+          </svg>
+        </div>
+        <div class="body"><h3 class="serif">pop-ups.</h3><p>Find our sweet little setup at local events and special collaborations.</p></div>
       </article>
-      <article class="card">
-        <img src="https://images.unsplash.com/photo-1772651392135-b891a5e4f8a3?w=800&h=800&fit=crop&q=80" alt="An assortment of cookies packed in a gift box" loading="lazy" width="800" height="800">
-        <h3 class="serif">custom gifting.</h3>
-        <p>Thoughtful, beautifully packaged treats for clients, teams, and special people.</p>
+      <article class="card2">
+        <div class="panel ging"><div class="emblem"><svg viewBox="0 0 100 100"><use href="#scallop"/></svg><div class="in"><svg viewBox="0 0 120 70" style="width:64px;height:40px"><use href="#bow"/></svg></div></div></div>
+        <div class="body"><h3 class="serif">custom gifting.</h3><p>Thoughtful, beautifully packaged treats for clients, teams, and special people.</p></div>
       </article>
     </div>
-    <div class="center"><a href="#signup" class="btn btn-dark">Inquire about events</a></div>
+
+    <div class="inquire" id="inquire">
+      <div>
+        <div class="eyebrow">event inquiries</div>
+        <h3 class="serif">let's plan something sweet.</h3>
+        <p>Tell us a little about your celebration and we'll be in touch to talk details.</p>
+        <ul>
+          <li><svg><use href="#heart"/></svg><span>Showers, weddings, birthdays, and parties</span></li>
+          <li><svg><use href="#heart"/></svg><span>Client and team gifting</span></li>
+          <li><svg><use href="#heart"/></svg><span>Pop-ups and collaborations</span></li>
+        </ul>
+      </div>
+      <iframe src="https://app.badmouthdigital.com/f/mAL9OwRRsbzfll4qKHK3?embed=1" title="Doughlirious event inquiry form" loading="lazy"></iframe>
+    </div>
   </div>
 </section>
 
+<!-- goods -->
+<style>
+.goods{background:var(--cream);border-top:1px solid var(--line)}
+.goods-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.good{background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px 18px 20px;text-align:center}
+.good svg{width:100%;max-width:170px;height:auto;margin:0 auto 12px}
+.good b{font-family:var(--serif);font-variation-settings:"SOFT" 100;font-weight:800;font-size:20px;display:block}
+.good span{font-size:13px;color:var(--cocoa-soft)}
+@media (max-width:900px){.goods-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.good{padding:18px 10px 16px}.good b{font-size:17px}}
+</style>
+<section class="goods" id="goods">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">doughlirious goods ♡ coming soon</div>
+      <h2 class="serif">wear it. carry it. sip it.</h2>
+      <p>Cozy crewnecks, caps, totes, and tumblers for the doughlirious-obsessed.</p>
+    </div>
+    <div class="goods-row">
+      <div class="good">
+        <svg viewBox="0 0 160 140" aria-hidden="true">
+          <path d="M52 14 C62 24 98 24 108 14 L140 30 L154 78 L132 86 L126 66 L126 130 L34 130 L34 66 L28 86 L6 78 L20 30Z" fill="#C3C99D" stroke="#4B2E24" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M52 14 C62 30 98 30 108 14" fill="none" stroke="#4B2E24" stroke-width="3"/>
+          <svg x="56" y="48" width="48" height="48" viewBox="0 0 100 100" style="color:#FFF8EE"><use href="#scallop"/></svg>
+          <text x="80" y="80" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="900" font-size="20" fill="#4B2E24">d.</text>
+        </svg>
+        <b>the crewneck.</b><span>sage, with the d. badge</span>
+      </div>
+      <div class="good">
+        <svg viewBox="0 0 160 140" aria-hidden="true">
+          <path d="M30 96 C30 46 54 26 82 26 C112 26 132 48 132 96Z" fill="#FFF8EE" stroke="#4B2E24" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M90 28 C116 34 132 56 132 96 L104 96 C104 64 100 40 90 28Z" fill="#C3C99D" stroke="#4B2E24" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M22 96 L150 96 C150 108 120 112 22 104Z" fill="#C3C99D" stroke="#4B2E24" stroke-width="3" stroke-linejoin="round"/>
+          <circle cx="82" cy="26" r="4" fill="#4B2E24"/>
+          <text x="72" y="70" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="900" font-size="11" fill="#4B2E24">doughlirious.</text>
+        </svg>
+        <b>the trucker cap.</b><span>cream &amp; sage</span>
+      </div>
+      <div class="good">
+        <svg viewBox="0 0 160 140" aria-hidden="true">
+          <path d="M50 44 C50 8 110 8 110 44" fill="none" stroke="#A9B07E" stroke-width="7"/>
+          <path d="M26 44 L134 44 L126 132 L34 132Z" fill="#FFF8EE" stroke="#4B2E24" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M31 112 L129 112 L126 132 L34 132Z" fill="#C3C99D" stroke="#4B2E24" stroke-width="3" stroke-linejoin="round"/>
+          <text x="80" y="82" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="900" font-size="18" fill="#4B2E24">doughlirious.</text>
+          <text x="80" y="96" text-anchor="middle" font-family="DM Sans, sans-serif" font-weight="700" font-size="6.5" letter-spacing="2" fill="#4B2E24">BAKERY &amp; EVENTS</text>
+        </svg>
+        <b>the tote.</b><span>for every sweet errand</span>
+      </div>
+      <div class="good">
+        <svg viewBox="0 0 160 140" aria-hidden="true">
+          <path d="M116 46 C140 46 140 92 116 92" fill="none" stroke="#4B2E24" stroke-width="9"/>
+          <path d="M116 46 C140 46 140 92 116 92" fill="none" stroke="#A9B07E" stroke-width="4"/>
+          <path d="M44 28 L116 28 L110 132 L50 132Z" fill="#A9B07E" stroke="#4B2E24" stroke-width="3" stroke-linejoin="round"/>
+          <rect x="40" y="18" width="80" height="14" rx="5" fill="#e8e2d6" stroke="#4B2E24" stroke-width="3"/>
+          <path d="M92 18 L98 2" stroke="#4B2E24" stroke-width="4" stroke-linecap="round"/>
+          <text x="80" y="90" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="900" font-size="30" fill="#FFF8EE">d.</text>
+        </svg>
+        <b>the tumbler.</b><span>sip something sweet</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- signup -->
+<style>
+.signup{background:var(--sage);text-align:center}
+.signup h2{font-size:clamp(42px,5.2vw,66px);margin:14px 0 12px;line-height:1}
+.signup p{max-width:520px;margin:0 auto 26px;font-size:17px}
+.form-box{max-width:520px;margin:0 auto}
+.form-box iframe{width:100%;height:300px;border:0;display:block;background:transparent;color-scheme:light}
+</style>
 <section class="signup" id="signup">
   <div class="wrap">
     <div class="eyebrow">be first in line</div>
     <h2 class="serif">sweet things are coming.</h2>
     <p>Get first dibs on launch news, flavor drops, and pop-up announcements.</p>
-    <div class="form-box" id="form-slot">
+    <div class="form-box">
       <iframe src="https://app.badmouthdigital.com/f/Vvb46fqE3RDdOjOs7qYi?embed=1" title="Join the Doughlirious sweet list" loading="lazy"></iframe>
     </div>
   </div>
@@ -297,7 +429,19 @@ footer .script{font-size:clamp(32px,8vw,40px);margin:26px 0 26px;color:var(--but
 
 </main>
 
-<div class="gingham" aria-hidden="true"></div>
+<!-- footer -->
+<style>
+footer{background:var(--cocoa);color:var(--cream);text-align:center;padding:64px 0 32px}
+footer .logo .word{font-size:clamp(40px,11vw,64px)}
+footer .logo .word svg{width:28px;height:28px;top:-22px;right:-12px}
+footer .logo small{font-size:12px}
+footer .script{font-size:clamp(32px,8vw,40px);margin:24px 0;color:var(--butter)}
+.flinks{display:flex;justify-content:center;gap:28px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;flex-wrap:wrap}
+.flinks a:hover{text-decoration:underline;text-underline-offset:6px}
+.fine{margin-top:38px;padding-top:22px;border-top:1px solid rgba(255,248,238,.18);font-size:13px;opacity:.8;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media (max-width:900px){.fine{justify-content:center}}
+</style>
+<div class="band ging" aria-hidden="true"></div>
 <footer>
   <div class="wrap">
     <a href="#top" class="logo">
@@ -305,10 +449,11 @@ footer .script{font-size:clamp(32px,8vw,40px);margin:26px 0 26px;color:var(--but
       <small>BAKERY &amp; EVENTS</small>
     </a>
     <div class="script">doughliriously good. freshly baked.</div>
-    <nav class="flinks">
+    <nav class="flinks" aria-label="Footer">
       <a href="#bakeshop">The Bakeshop</a>
-      <a href="#gifting">Gifting</a>
+      <a href="#gifting">Birdie Gifting</a>
       <a href="#events">Events</a>
+      <a href="#inquire">Plan an event</a>
       <a href="#signup">Join the sweet list</a>
     </nav>
     <div class="fine">
@@ -319,10 +464,14 @@ footer .script{font-size:clamp(32px,8vw,40px);margin:26px 0 26px;color:var(--but
 </footer>
 
 <script>
-  // scrolling strip: repeat the words so the loop is seamless
+{
   const words = ['COOKIES','CINNAMON ROLLS','SPECIALTY BAKES','GIFTS','EVENTS'];
   const one = words.map(w => '&nbsp;' + w + '&nbsp;&nbsp;♡&nbsp;').join('');
   document.getElementById('track').innerHTML = '<span>' + one.repeat(3) + '</span><span>' + one.repeat(3) + '</span>';
+  const menu = document.getElementById('menu'), burger = document.getElementById('burger');
+  burger.addEventListener('click', () => burger.setAttribute('aria-expanded', menu.classList.toggle('open')));
+  menu.addEventListener('click', e => { if (e.target.closest('a')) { menu.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); } });
+}
 </script>
 </body>
 </html>
