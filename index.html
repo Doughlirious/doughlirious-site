@@ -541,15 +541,22 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,248,238,.96);backdro
 .duo .b1{left:4%;top:14%;transform:rotate(-8deg)}
 .duo .b2{right:4%;bottom:12%;color:var(--sage);transform:rotate(7deg)}
 .duo .hrt{position:absolute;left:46%;top:44%;width:13%;color:var(--cocoa);transform:rotate(-10deg)}
+.about em.sc{font-family:var(--script);font-style:normal;font-size:24px;color:var(--cocoa)}
 .duo .bowa{position:absolute;right:10%;top:6%;width:24%;color:var(--sage-deep);transform:rotate(14deg)}
 .about h2{font-size:clamp(42px,5.4vw,68px);line-height:1;margin:14px 0 8px}
 .about .script.big{font-size:clamp(30px,3.4vw,42px);color:var(--sage-deep)}
 .about p{color:var(--cocoa-soft);font-size:17px;margin:18px 0 0;max-width:540px}
-.vals{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0;padding:0;list-style:none}
-.vals li{display:inline-flex;align-items:center;gap:8px;background:var(--butter);border-radius:999px;padding:9px 16px;font-weight:500;font-size:14px}
-.vals svg{width:16px;height:16px}
+.about .lede{font-size:19px;color:var(--cocoa)}
+.about .lede em{font-family:var(--script);font-style:normal;font-size:28px;line-height:1.25;color:var(--sage-deep);display:block;margin-top:6px}
+.about strong{color:var(--cocoa)}
+.promises{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px}
+.pr{background:var(--butter);border-radius:20px;padding:16px 16px 18px}
+.pr svg{width:28px;height:28px;color:var(--sage-deep);margin-bottom:6px}
+.pr b{display:block;font-family:var(--serif);font-variation-settings:"SOFT" 100;font-weight:800;font-size:18px;line-height:1.15;margin-bottom:4px}
+.pr span{font-size:14px;color:var(--cocoa-soft);line-height:1.45;display:block}
+.about .ps{font-size:14px;margin-top:6px}
 .xo{font-family:var(--script);font-size:clamp(34px,4vw,46px);margin-top:22px;line-height:1}
-@media (max-width:900px){.about .wrap{grid-template-columns:1fr;gap:28px}.duo{max-width:320px}}
+@media (max-width:900px){.about .wrap{grid-template-columns:1fr;gap:28px}.duo{max-width:320px}.promises{grid-template-columns:1fr}}
 </style>
 <section class="about" id="about">
   <div class="wrap">
@@ -561,18 +568,20 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,248,238,.96);backdro
       <svg class="bowa" viewBox="0 0 120 70"><use href="#bow"/></svg>
     </div>
     <div>
-      <div class="eyebrow">nice to meet you ♡</div>
+      <div class="eyebrow">the story behind the bow ♡</div>
       <h2 class="serif">hi, we're doughlirious.</h2>
-      <div class="script big">two bakers, one oven, a whole lot of love.</div>
-      <p>Doughlirious started in a home kitchen in Western Pennsylvania with one simple belief: life's little moments deserve something sweet. We're Hailey and Jordyn, and we bake every batch from scratch, tie every box with a bow, and tuck a little extra love into every order.</p>
-      <p>Whether it's a Christmas cookie tray, a surprise from a little birdie, or the sweetest table at your party, we're here to make your day a little more doughlirious.</p>
-      <ul class="vals">
-        <li><svg><use href="#heart"/></svg>made from scratch</li>
-        <li><svg><use href="#heart"/></svg>baked fresh, never frozen</li>
-        <li><svg><use href="#heart"/></svg>wrapped with love</li>
-        <li><svg><use href="#heart"/></svg>proudly Western PA</li>
-      </ul>
+      <div class="script big">it all started with a little birdie.</div>
+      <p class="lede">Doughlirious began as Birdie's Bakery: a home oven, a lot of cookies, and one tiny bird in a chef hat.</p>
+      <p>Then it grew. Gift boxes turned into surprise deliveries. Surprise deliveries turned into cookie bars at showers and weddings, pop-ups around town, and Christmas trays by the dozen. Our little bakery became so much more, so it needed a bigger name.</p>
+      <p>But we could never leave our Birdie behind. So our little bird in the chef hat got a brand-new job: delivering every <em class="sc">A Little Birdie Told Me…</em> surprise gift. <strong>Doughlirious is what Birdie's Bakery grew up to be.</strong></p>
+      <p>We're Hailey and Jordyn, and we still bake every batch from scratch, in small batches, fresh and never frozen, right here in Western PA. Because a box of cookies can say what a text message can't.</p>
+      <div class="promises">
+        <div class="pr"><svg viewBox="0 0 100 100"><use href="#scallop"/></svg><b>made from scratch.</b><span>Every batch by hand. No shortcuts, no mixes.</span></div>
+        <div class="pr"><svg viewBox="0 0 24 24"><use href="#heart"/></svg><b>baked for the moment.</b><span>Birthdays, new babies, Christmas trays and just-because Tuesdays.</span></div>
+        <div class="pr"><svg viewBox="0 0 120 70"><use href="#bow"/></svg><b>wrapped like a present.</b><span>Every box gets a bow. Every single one.</span></div>
+      </div>
       <div class="xo">xo, Hailey &amp; Jordyn</div>
+      <p class="ps">p.s. if you spot us at a pop-up, come say hi ♡</p>
     </div>
   </div>
 </section>
