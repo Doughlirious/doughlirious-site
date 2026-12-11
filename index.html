@@ -99,6 +99,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,248,238,.96);backdro
     <nav class="menu" id="menu">
       <a href="#bakeshop">The Bakeshop</a>
       <a href="#gifting">Birdie Gifting</a>
+      <a href="#drop">The Drop</a>
       <a href="#events">Events</a>
       <a href="#order" class="btn btn-dark">Order up ♡</a>
     </nav>
@@ -209,7 +210,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,248,238,.96);backdro
       </article>
       <article class="card2">
         <div class="panel" style="background:var(--sage)"><div class="emblem butter"><svg viewBox="0 0 100 100"><use href="#scallop"/></svg><div class="in"><div><div class="eyebrow" style="font-size:9px;letter-spacing:.3em">the</div><div class="serif" style="font-size:19px;line-height:1">doughlirious</div><div class="eyebrow" style="font-size:12px">drop</div></div></div></div></div>
-        <div class="body"><h3 class="serif">the doughlirious drop.</h3><p>Limited flavors, here for a short time. Sweet list members hear about every drop first.</p><span class="soon">launching soon</span></div>
+        <div class="body"><h3 class="serif">the doughlirious drop.</h3><p>A monthly subscription box of limited flavors, gone when they're gone.</p><a href="#drop" class="soon">see the drop →</a></div>
       </article>
     </div>
   </div>
@@ -226,11 +227,35 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,248,238,.96);backdro
 .facts svg{width:20px;height:20px;flex:none;margin-top:3px}
 .price{display:inline-flex;align-items:baseline;gap:8px;background:var(--sage);border-radius:999px;padding:8px 18px;margin-bottom:18px}
 .price b{font-family:var(--serif);font-variation-settings:"SOFT" 100;font-weight:900;font-size:28px}
-.formcard{background:#fff;border:1px solid var(--line);border-radius:28px;padding:10px;box-shadow:0 18px 40px rgba(75,46,36,.08)}
-.formcard iframe{width:100%;height:1500px;border:0;display:block;border-radius:20px;color-scheme:light}
+.formcard{background:#fff;border:1px solid var(--line);border-radius:28px;padding:34px 32px;box-shadow:0 18px 40px rgba(75,46,36,.08)}
+.of{display:grid;gap:22px}
+.of .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.of label.f,.of fieldset{display:grid;gap:8px;margin:0;padding:0;border:0;min-width:0}
+.of .lab,.of legend{font-weight:700;font-size:14px;letter-spacing:.02em;padding:0;margin-bottom:8px}
+.of .lab i,.of legend i{color:#B5533C;font-style:normal}
+.of input[type=text],.of input[type=tel],.of input[type=email],.of textarea{font:inherit;font-size:16px;color:var(--cocoa);background:var(--cream);border:1.5px solid var(--line);border-radius:14px;padding:13px 16px;width:100%;min-height:48px}
+.of textarea{min-height:96px;resize:vertical}
+.of input:focus,.of textarea:focus{outline:none;border-color:var(--sage-deep);box-shadow:0 0 0 3px rgba(169,176,126,.35)}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pill{position:relative}
+.pill input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.pill span{display:inline-flex;align-items:center;min-height:46px;padding:10px 18px;border:1.5px solid var(--line);border-radius:999px;background:var(--cream);font-weight:500;font-size:15px;cursor:pointer;transition:background .15s,border-color .15s}
+.pill input:checked+span{background:var(--cocoa);border-color:var(--cocoa);color:var(--cream)}
+.pill input:focus-visible+span{outline:3px solid var(--sage-deep);outline-offset:2px}
+.pill.wide span{font-size:14px}
+.total{display:flex;justify-content:space-between;align-items:center;background:var(--butter);border-radius:18px;padding:14px 20px}
+.total b{font-family:var(--serif);font-variation-settings:"SOFT" 100;font-weight:900;font-size:26px}
+.of .btn{width:100%}
+.of .note{font-size:13px;color:var(--cocoa-soft);text-align:center;margin:0}
+.of .err{color:#B5533C;font-size:14px;margin:0;display:none}
+.thanks{display:none;text-align:center;padding:30px 10px}
+.thanks svg{width:120px;height:auto;margin:0 auto 6px}
+.thanks h3{font-size:36px;margin:6px 0 10px;line-height:1.05}
+.thanks p{color:var(--cocoa-soft);font-size:17px;margin:0 auto;max-width:400px}
+.formcard.done .of{display:none}.formcard.done .thanks{display:block}
 .order-info small{display:block;color:var(--cocoa-soft);font-size:14px}
 .order-info small a{text-decoration:underline;text-underline-offset:3px}
-@media (max-width:900px){.order-wrap{grid-template-columns:1fr;gap:28px}.formcard iframe{height:1750px}}
+@media (max-width:900px){.order-wrap{grid-template-columns:1fr;gap:28px}.formcard{padding:24px 18px}.of .row{grid-template-columns:1fr}}
 </style>
 <section class="order" id="order">
   <div class="wrap order-wrap">
@@ -246,8 +271,49 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,248,238,.96);backdro
       </ul>
       <small>Form not loading? <a href="https://docs.google.com/forms/d/e/1FAIpQLSc9hLhpsslCn2vd9tTPuKtkMncvM8bPMqz3zPIbS5toxHTFWw/viewform" target="_blank" rel="noopener">Open the order form here</a>.</small>
     </div>
-    <div class="formcard">
-      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSc9hLhpsslCn2vd9tTPuKtkMncvM8bPMqz3zPIbS5toxHTFWw/viewform?embedded=true" title="Doughlirious cookie tray order form" loading="lazy">Loading…</iframe>
+    <div class="formcard" id="formcard">
+      <form class="of" id="orderForm" action="https://docs.google.com/forms/d/e/1FAIpQLSc9hLhpsslCn2vd9tTPuKtkMncvM8bPMqz3zPIbS5toxHTFWw/formResponse" method="POST" target="gf_sink">
+        <div class="row">
+          <label class="f"><span class="lab">Your name <i>*</i></span><input type="text" name="entry.1000020" autocomplete="name" required></label>
+          <label class="f"><span class="lab">Phone number <i>*</i></span><input type="tel" name="entry.1000022" autocomplete="tel" required></label>
+        </div>
+        <label class="f"><span class="lab">Email <i>*</i></span><input type="email" name="entry.1000025" autocomplete="email" required></label>
+        <fieldset>
+          <legend>How many trays? <i>*</i></legend>
+          <div class="pills">
+            <label class="pill"><input type="radio" name="entry.1000026" value="1" required><span>1 tray</span></label>
+            <label class="pill"><input type="radio" name="entry.1000026" value="2"><span>2 trays</span></label>
+            <label class="pill"><input type="radio" name="entry.1000026" value="3"><span>3 trays</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Pick-up time on December 23 <i>*</i></legend>
+          <div class="pills">
+            <label class="pill"><input type="radio" name="entry.1000023" value="December 23 at 3:00pm" required><span>3:00pm</span></label>
+            <label class="pill"><input type="radio" name="entry.1000023" value="December 23 at 4:00pm"><span>4:00pm</span></label>
+            <label class="pill"><input type="radio" name="entry.1000023" value="December 23 at 5:00pm"><span>5:00pm</span></label>
+            <label class="pill wide"><input type="radio" name="entry.1000023" value="If none of these options work for you, please contact either Jordyn or Hailey!"><span>None of these work for me</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>How would you like to pay? <i>*</i></legend>
+          <div class="pills">
+            <label class="pill"><input type="radio" name="entry.197602729" value="Venmo" required><span>Venmo</span></label>
+            <label class="pill"><input type="radio" name="entry.197602729" value="Paypal"><span>PayPal</span></label>
+          </div>
+        </fieldset>
+        <label class="f"><span class="lab">Anything we should know?</span><textarea name="entry.448728632" placeholder="allergies, a gift note, anything sweet"></textarea></label>
+        <div class="total"><span>Your total</span><b id="ototal">$0</b></div>
+        <p class="err" id="oerr">Something went wrong sending your order. Please try again, or use the link on the left.</p>
+        <button type="submit" class="btn btn-dark" id="osend">Place my order ♡</button>
+        <p class="note">No payment now. We'll email you payment and pick-up details.</p>
+      </form>
+      <div class="thanks" role="status" aria-live="polite">
+        <svg viewBox="20 10 480 470" aria-hidden="true"><use href="#birdie"/></svg>
+        <h3 class="serif">you're on the list!</h3>
+        <p>Thank you for your order ♡ Watch your email for payment and pick-up details.</p>
+      </div>
+      <iframe name="gf_sink" id="gf_sink" title="" aria-hidden="true" tabindex="-1" style="display:none"></iframe>
     </div>
   </div>
 </section>
@@ -316,6 +382,79 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,248,238,.96);backdro
       <div class="tagc" role="listitem"><span class="eyebrow">thinking of you</span><span class="script">You could use a little sweetness today!</span><svg><use href="#heart"/></svg></div>
       <div class="tagc" role="listitem"><span class="eyebrow">just because</span><span class="script">Someone's thinking of you!</span><svg><use href="#heart"/></svg></div>
       <div class="tagc" role="listitem"><span class="eyebrow">new baby</span><span class="script">Your nest just got a little fuller!</span><svg><use href="#heart"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<!-- drop -->
+<style>
+.drop{background:var(--cocoa);color:var(--cream);position:relative;overflow:hidden}
+.drop::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,241,201,.12) 1.6px,transparent 1.7px);background-size:22px 22px;pointer-events:none}
+.drop .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.drop .eyebrow{color:var(--sage)}
+.drop h2{font-size:clamp(44px,6vw,78px);line-height:.95;margin:14px 0 10px;color:var(--butter)}
+.drop .script{font-size:clamp(30px,3.4vw,42px);color:var(--sage)}
+.drop p.lead{font-size:17px;color:rgba(255,248,238,.82);max-width:470px;margin:18px 0 26px}
+.dsteps{list-style:none;padding:0;margin:0 0 30px;display:grid;gap:12px;counter-reset:d}
+.dsteps li{display:flex;gap:16px;align-items:center;background:rgba(255,248,238,.07);border:1px solid rgba(255,248,238,.14);border-radius:18px;padding:14px 18px}
+.dsteps li::before{counter-increment:d;content:counter(d);flex:none;width:38px;height:38px;border-radius:50%;background:var(--butter);color:var(--cocoa);display:grid;place-items:center;font-family:var(--serif);font-weight:900;font-size:19px}
+.dsteps b{display:block;font-family:var(--serif);font-variation-settings:"SOFT" 100;font-weight:800;font-size:19px;color:var(--butter)}
+.dsteps span{font-size:14px;color:rgba(255,248,238,.75)}
+.drop .btn-light{background:var(--butter);border-color:var(--butter)}
+.drop small{display:block;margin-top:14px;font-size:13px;color:rgba(255,248,238,.6)}
+.boxart{position:relative;max-width:470px;width:100%;margin:0 auto}
+.boxart .box{width:100%;height:auto;animation:bob 4s ease-in-out infinite;filter:drop-shadow(0 26px 30px rgba(0,0,0,.35))}
+@keyframes bob{50%{transform:translateY(-10px) rotate(-1.5deg)}}
+.months{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.months span{font-size:11px;font-weight:700;letter-spacing:.14em;border:1.5px dashed rgba(255,248,238,.35);border-radius:999px;padding:7px 12px;color:rgba(255,248,238,.65)}
+.months span.on{background:var(--sage);border:1.5px solid var(--sage);color:var(--cocoa)}
+.spark{position:absolute;color:var(--butter);animation:tw 2.4s ease-in-out infinite}
+.spark svg{width:100%;height:100%}
+@keyframes tw{50%{opacity:.25;transform:scale(.7)}}
+@media (max-width:900px){.drop .wrap{grid-template-columns:1fr;gap:40px}.boxart{max-width:340px;order:-1}}
+</style>
+<section class="drop" id="drop">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">coming soon ♡ monthly subscription</div>
+      <h2 class="serif">the doughlirious drop.</h2>
+      <div class="script">a little surprise, every single month.</div>
+      <p class="lead">A brand-new box of limited-edition flavors, made once and gone when they're gone. Subscribe once and the sweetness shows up all year long.</p>
+      <ol class="dsteps">
+        <li><div><b>join the drop.</b><span>Sign up once. That's it.</span></div></li>
+        <li><div><b>we bake something new.</b><span>Fresh flavors each month that you won't find anywhere else.</span></div></li>
+        <li><div><b>it drops. you devour.</b><span>Your box is ready every month. Members hear the flavors first.</span></div></li>
+      </ol>
+      <a href="#signup" class="btn btn-light">Get on the drop list</a>
+      <small>Pricing and launch date coming soon. Join the sweet list to be the first to know.</small>
+    </div>
+    <div class="boxart" aria-hidden="true">
+      <svg class="box" viewBox="0 0 400 380">
+        <ellipse cx="200" cy="350" rx="150" ry="14" fill="rgba(0,0,0,.25)"/>
+        <path d="M70 160 L330 160 L314 338 L86 338 Z" fill="#FFF1C9" stroke="#FFF8EE" stroke-width="4" stroke-linejoin="round"/>
+        <rect x="183" y="160" width="34" height="178" fill="#C3C99D"/>
+        <path d="M52 118 L348 118 L348 168 L52 168 Z" fill="#FFE7A6" stroke="#FFF8EE" stroke-width="4" stroke-linejoin="round" transform="rotate(-4 200 143)"/>
+        <rect x="183" y="112" width="34" height="58" fill="#A9B07E" transform="rotate(-4 200 143)"/>
+        <g transform="translate(200 104) rotate(-4)">
+          <path d="M0 0 C-24 -40 -86 -44 -88 -14 C-90 14 -30 12 0 0Z" fill="#C3C99D" stroke="#A9B07E" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M0 0 C24 -40 86 -44 88 -14 C90 14 30 12 0 0Z" fill="#C3C99D" stroke="#A9B07E" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M-6 6 C-18 26 -30 40 -44 52 M6 6 C18 26 30 40 44 52" stroke="#A9B07E" stroke-width="10" stroke-linecap="round" fill="none"/>
+          <ellipse cx="0" cy="2" rx="12" ry="13" fill="#A9B07E"/>
+        </g>
+        <text x="186" y="240" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="900" font-size="26" fill="#4B2E24">doughlirious.</text>
+        <text x="186" y="264" text-anchor="middle" font-family="DM Sans, sans-serif" font-weight="700" font-size="12" letter-spacing="4" fill="#4B2E24">THE MONTHLY DROP</text>
+        <g transform="translate(318 262) rotate(14)">
+          <line x1="-38" y1="-40" x2="-6" y2="-6" stroke="#FFF8EE" stroke-width="2"/>
+          <rect x="-8" y="-12" width="70" height="92" rx="12" fill="#FFF8EE" stroke="#C3C99D" stroke-width="3"/>
+          <circle cx="27" cy="2" r="5" fill="#FFE7A6" stroke="#A9B07E" stroke-width="2"/>
+          <text x="27" y="54" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="900" font-size="38" fill="#4B2E24">?</text>
+          <text x="27" y="70" text-anchor="middle" font-family="DM Sans, sans-serif" font-weight="700" font-size="7" letter-spacing="1.5" fill="#4B2E24">TOP SECRET</text>
+        </g>
+      </svg>
+      <div class="spark" style="left:6%;top:10%;width:26px;height:26px"><svg viewBox="0 0 24 24"><path d="M12 0 L14.5 9.5 L24 12 L14.5 14.5 L12 24 L9.5 14.5 L0 12 L9.5 9.5Z" fill="currentColor"/></svg></div>
+      <div class="spark" style="right:4%;top:2%;width:18px;height:18px;animation-delay:.8s"><svg viewBox="0 0 24 24"><path d="M12 0 L14.5 9.5 L24 12 L14.5 14.5 L12 24 L9.5 14.5 L0 12 L9.5 9.5Z" fill="currentColor"/></svg></div>
+      <div class="spark" style="left:14%;bottom:30%;width:14px;height:14px;animation-delay:1.5s"><svg viewBox="0 0 24 24"><path d="M12 0 L14.5 9.5 L24 12 L14.5 14.5 L12 24 L9.5 14.5 L0 12 L9.5 9.5Z" fill="currentColor"/></svg></div>
+      <div class="months"><span class="on">JAN ?</span><span>FEB ?</span><span>MAR ?</span><span>APR ?</span><span>MAY ?</span><span>JUN ?</span></div>
     </div>
   </div>
 </section>
@@ -428,6 +567,7 @@ footer .script{font-size:clamp(32px,8vw,40px);margin:24px 0;color:var(--butter)}
       <a href="#bakeshop">The Bakeshop</a>
       <a href="#order">Order</a>
       <a href="#gifting">Birdie Gifting</a>
+      <a href="#drop">The Drop</a>
       <a href="#events">Events</a>
       <a href="#inquire">Plan an event</a>
       <a href="#signup">Join the sweet list</a>
@@ -447,6 +587,13 @@ footer .script{font-size:clamp(32px,8vw,40px);margin:24px 0;color:var(--butter)}
   const menu = document.getElementById('menu'), burger = document.getElementById('burger');
   burger.addEventListener('click', () => burger.setAttribute('aria-expanded', menu.classList.toggle('open')));
   menu.addEventListener('click', e => { if (e.target.closest('a')) { menu.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); } });
+
+  const of = document.getElementById('orderForm');
+  const tot = document.getElementById('ototal');
+  of.addEventListener('change', () => { const n = of.querySelector('input[name="entry.1000026"]:checked'); tot.textContent = '$' + (n ? 36 * +n.value : 0); });
+  let sent = false;
+  document.getElementById('gf_sink').addEventListener('load', () => { if (sent) { const c = document.getElementById('formcard'); c.classList.add('done'); c.scrollIntoView({behavior:'smooth', block:'center'}); } });
+  of.addEventListener('submit', () => { sent = true; const b = document.getElementById('osend'); b.disabled = true; b.textContent = 'Sending…'; setTimeout(() => { if (!document.getElementById('formcard').classList.contains('done')) { b.disabled = false; b.textContent = 'Place my order ♡'; document.getElementById('oerr').style.display = 'block'; } }, 15000); });
 }
 </script>
 </body>
