@@ -338,17 +338,22 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,248,238,.96);backdro
 .steps svg{width:26px;height:26px;margin-bottom:8px}
 .steps b{display:block;font-family:var(--serif);font-variation-settings:"SOFT" 100;font-weight:800;font-size:19px;line-height:1.15}
 .steps span{font-size:14px;color:var(--cocoa-soft)}
-.tags{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px 4px 20px;margin-top:40px}
-.tagc{flex:0 0 176px;scroll-snap-align:start;position:relative;background:var(--cream);border:2px solid var(--sage);border-radius:22px 22px 18px 18px;padding:38px 16px 20px;text-align:center;box-shadow:0 10px 22px rgba(75,46,36,.08)}
+.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:44px 22px;padding:44px 0 10px;margin-top:30px}
+.tagc{flex:0 0 200px;position:relative;background:var(--cream);border:2px solid var(--sage);border-radius:22px 22px 18px 18px;padding:38px 16px 20px;text-align:center;box-shadow:0 10px 22px rgba(75,46,36,.08)}
 .tagc:nth-child(even){transform:rotate(2deg)} .tagc:nth-child(odd){transform:rotate(-2deg)}
 .tagc::before{content:"";position:absolute;top:12px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--butter);border:2px solid var(--sage-deep)}
 .tagc::after{content:"";position:absolute;top:-30px;left:50%;width:2px;height:44px;margin-left:-1px;background:var(--sage-deep)}
 .tagc .eyebrow{font-size:10px;letter-spacing:.2em;display:block;margin-bottom:8px}
-.tagc .script{font-size:24px;line-height:1.05}
+.tagc .script{font-size:25px;line-height:1.1;display:block}
+.tags-head{text-align:center;margin-top:64px}
+.tags-head .script{font-size:clamp(34px,4vw,46px)}
+.tags-head p{margin:4px 0 0;color:var(--cocoa-soft);font-size:15px}
+.tagc:hover{transform:rotate(0) translateY(-4px)}
+.tagc{transition:transform .2s ease}
 .tagc svg{width:18px;height:18px;margin:10px auto 0}
 .giftcta{display:flex;flex-wrap:wrap;align-items:center;gap:16px}
 .giftcta small{color:var(--cocoa-soft);font-size:14px}
-@media (max-width:900px){.gift-top{grid-template-columns:1fr;gap:40px}.steps{grid-template-columns:1fr}.birdie{max-width:360px}}
+@media (max-width:900px){.tags{gap:40px 14px}.tagc{flex:0 0 calc(50% - 7px);padding:36px 10px 18px}.tagc .script{font-size:21px}.gift-top{grid-template-columns:1fr;gap:40px}.steps{grid-template-columns:1fr}.birdie{max-width:360px}}
 </style>
 <section class="gifting" id="gifting">
   <div class="wrap">
@@ -374,14 +379,15 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,248,238,.96);backdro
         <div class="giftcta"><a href="#signup" class="btn btn-dark">Send a little birdie</a><small>Gifting opens at launch. Join the sweet list to be first.</small></div>
       </div>
     </div>
+    <div class="tags-head"><div class="script">pick a tag for the moment.</div><p>Every Little Birdie box comes tied with a bow and one of these sweet notes.</p></div>
     <div class="tags" role="list" aria-label="Gift tag messages">
-      <div class="tagc" role="listitem"><span class="eyebrow">birthday</span><span class="script">It's your birthday!</span><svg><use href="#heart"/></svg></div>
-      <div class="tagc" role="listitem"><span class="eyebrow">anniversary</span><span class="script">Happy anniversary!</span><svg><use href="#heart"/></svg></div>
-      <div class="tagc" role="listitem"><span class="eyebrow">congratulations</span><span class="script">You've got something to celebrate!</span><svg><use href="#heart"/></svg></div>
-      <div class="tagc" role="listitem"><span class="eyebrow">thank you</span><span class="script">You're so appreciated!</span><svg><use href="#heart"/></svg></div>
-      <div class="tagc" role="listitem"><span class="eyebrow">thinking of you</span><span class="script">You could use a little sweetness today!</span><svg><use href="#heart"/></svg></div>
-      <div class="tagc" role="listitem"><span class="eyebrow">just because</span><span class="script">Someone's thinking of you!</span><svg><use href="#heart"/></svg></div>
-      <div class="tagc" role="listitem"><span class="eyebrow">new baby</span><span class="script">Your nest just got a little fuller!</span><svg><use href="#heart"/></svg></div>
+      <div class="tagc" role="listitem"><span class="eyebrow">birthday</span><span class="script">Make a wish… then grab a cookie!</span><svg><use href="#heart"/></svg></div>
+      <div class="tagc" role="listitem"><span class="eyebrow">anniversary</span><span class="script">Still sweet on you, after all this time.</span><svg><use href="#heart"/></svg></div>
+      <div class="tagc" role="listitem"><span class="eyebrow">congratulations</span><span class="script">Look at you go! Treat yourself.</span><svg><use href="#heart"/></svg></div>
+      <div class="tagc" role="listitem"><span class="eyebrow">thank you</span><span class="script">Thanks a batch!</span><svg><use href="#heart"/></svg></div>
+      <div class="tagc" role="listitem"><span class="eyebrow">thinking of you</span><span class="script">Sending a little sweetness your way.</span><svg><use href="#heart"/></svg></div>
+      <div class="tagc" role="listitem"><span class="eyebrow">just because</span><span class="script">No reason. You're just that sweet.</span><svg><use href="#heart"/></svg></div>
+      <div class="tagc" role="listitem"><span class="eyebrow">new baby</span><span class="script">Your nest just got a little sweeter!</span><svg><use href="#heart"/></svg></div>
     </div>
   </div>
 </section>
