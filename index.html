@@ -100,8 +100,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,248,238,.96);backdro
       <a href="#bakeshop">The Bakeshop</a>
       <a href="#gifting">Birdie Gifting</a>
       <a href="#events">Events</a>
-      <a href="#goods">Goods</a>
-      <a href="#signup" class="btn btn-dark">Order up ♡</a>
+      <a href="#order" class="btn btn-dark">Order up ♡</a>
     </nav>
   </div>
 </header>
@@ -144,7 +143,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,248,238,.96);backdro
       <div class="script tag">doughliriously good. freshly baked. <svg><use href="#heart"/></svg></div>
       <p>Ridiculously good cookies, dreamy cinnamon rolls, and little sweet moments worth celebrating. Welcome to your new favorite bakery.</p>
       <div class="actions">
-        <a href="#bakeshop" class="btn btn-dark">Explore the bakeshop</a>
+        <a href="#order" class="btn btn-dark">Order a cookie tray</a>
         <a href="#events" class="btn btn-light">Plan something sweet</a>
       </div>
     </div>
@@ -212,6 +211,43 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,248,238,.96);backdro
         <div class="panel" style="background:var(--sage)"><div class="emblem butter"><svg viewBox="0 0 100 100"><use href="#scallop"/></svg><div class="in"><div><div class="eyebrow" style="font-size:9px;letter-spacing:.3em">the</div><div class="serif" style="font-size:19px;line-height:1">doughlirious</div><div class="eyebrow" style="font-size:12px">drop</div></div></div></div></div>
         <div class="body"><h3 class="serif">the doughlirious drop.</h3><p>Limited flavors, here for a short time. Sweet list members hear about every drop first.</p><span class="soon">launching soon</span></div>
       </article>
+    </div>
+  </div>
+</section>
+
+<!-- order -->
+<style>
+.order{background:var(--butter-soft)}
+.order-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+.order-info h2{font-size:clamp(38px,5vw,58px);line-height:1.04;margin:14px 0}
+.order-info p{color:var(--cocoa-soft);font-size:17px;margin:0 0 18px}
+.facts{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:10px}
+.facts li{display:flex;gap:10px;align-items:flex-start;background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:12px 16px}
+.facts svg{width:20px;height:20px;flex:none;margin-top:3px}
+.price{display:inline-flex;align-items:baseline;gap:8px;background:var(--sage);border-radius:999px;padding:8px 18px;margin-bottom:18px}
+.price b{font-family:var(--serif);font-variation-settings:"SOFT" 100;font-weight:900;font-size:28px}
+.formcard{background:#fff;border:1px solid var(--line);border-radius:28px;padding:10px;box-shadow:0 18px 40px rgba(75,46,36,.08)}
+.formcard iframe{width:100%;height:1500px;border:0;display:block;border-radius:20px;color-scheme:light}
+.order-info small{display:block;color:var(--cocoa-soft);font-size:14px}
+.order-info small a{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:900px){.order-wrap{grid-template-columns:1fr;gap:28px}.formcard iframe{height:1750px}}
+</style>
+<section class="order" id="order">
+  <div class="wrap order-wrap">
+    <div class="order-info">
+      <div class="eyebrow">now taking orders ♡</div>
+      <h2 class="serif">christmas cookie trays.</h2>
+      <div class="price"><b>$36</b><span>per tray · 3 dozen</span></div>
+      <ul class="facts">
+        <li><svg><use href="#heart"/></svg><span>36 homemade cookies: four each of eight holiday favorites</span></li>
+        <li><svg><use href="#heart"/></svg><span>Freshly baked, never frozen</span></li>
+        <li><svg><use href="#heart"/></svg><span>Pick-up on December 23</span></li>
+        <li><svg><use href="#heart"/></svg><span>Pay by Venmo or PayPal. We'll email payment and pick-up details after you order.</span></li>
+      </ul>
+      <small>Form not loading? <a href="https://docs.google.com/forms/d/e/1FAIpQLSc9hLhpsslCn2vd9tTPuKtkMncvM8bPMqz3zPIbS5toxHTFWw/viewform" target="_blank" rel="noopener">Open the order form here</a>.</small>
+    </div>
+    <div class="formcard">
+      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSc9hLhpsslCn2vd9tTPuKtkMncvM8bPMqz3zPIbS5toxHTFWw/viewform?embedded=true" title="Doughlirious cookie tray order form" loading="lazy">Loading…</iframe>
     </div>
   </div>
 </section>
@@ -347,68 +383,6 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,248,238,.96);backdro
   </div>
 </section>
 
-<!-- goods -->
-<style>
-.goods{background:var(--cream);border-top:1px solid var(--line)}
-.goods-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
-.good{background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px 18px 20px;text-align:center}
-.good svg{width:100%;max-width:170px;height:auto;margin:0 auto 12px}
-.good b{font-family:var(--serif);font-variation-settings:"SOFT" 100;font-weight:800;font-size:20px;display:block}
-.good span{font-size:13px;color:var(--cocoa-soft)}
-@media (max-width:900px){.goods-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.good{padding:18px 10px 16px}.good b{font-size:17px}}
-</style>
-<section class="goods" id="goods">
-  <div class="wrap">
-    <div class="head">
-      <div class="eyebrow">doughlirious goods ♡ coming soon</div>
-      <h2 class="serif">wear it. carry it. sip it.</h2>
-      <p>Cozy crewnecks, caps, totes, and tumblers for the doughlirious-obsessed.</p>
-    </div>
-    <div class="goods-row">
-      <div class="good">
-        <svg viewBox="0 0 160 140" aria-hidden="true">
-          <path d="M52 14 C62 24 98 24 108 14 L140 30 L154 78 L132 86 L126 66 L126 130 L34 130 L34 66 L28 86 L6 78 L20 30Z" fill="#C3C99D" stroke="#4B2E24" stroke-width="3" stroke-linejoin="round"/>
-          <path d="M52 14 C62 30 98 30 108 14" fill="none" stroke="#4B2E24" stroke-width="3"/>
-          <svg x="56" y="48" width="48" height="48" viewBox="0 0 100 100" style="color:#FFF8EE"><use href="#scallop"/></svg>
-          <text x="80" y="80" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="900" font-size="20" fill="#4B2E24">d.</text>
-        </svg>
-        <b>the crewneck.</b><span>sage, with the d. badge</span>
-      </div>
-      <div class="good">
-        <svg viewBox="0 0 160 140" aria-hidden="true">
-          <path d="M30 96 C30 46 54 26 82 26 C112 26 132 48 132 96Z" fill="#FFF8EE" stroke="#4B2E24" stroke-width="3" stroke-linejoin="round"/>
-          <path d="M90 28 C116 34 132 56 132 96 L104 96 C104 64 100 40 90 28Z" fill="#C3C99D" stroke="#4B2E24" stroke-width="3" stroke-linejoin="round"/>
-          <path d="M22 96 L150 96 C150 108 120 112 22 104Z" fill="#C3C99D" stroke="#4B2E24" stroke-width="3" stroke-linejoin="round"/>
-          <circle cx="82" cy="26" r="4" fill="#4B2E24"/>
-          <text x="72" y="70" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="900" font-size="11" fill="#4B2E24">doughlirious.</text>
-        </svg>
-        <b>the trucker cap.</b><span>cream &amp; sage</span>
-      </div>
-      <div class="good">
-        <svg viewBox="0 0 160 140" aria-hidden="true">
-          <path d="M50 44 C50 8 110 8 110 44" fill="none" stroke="#A9B07E" stroke-width="7"/>
-          <path d="M26 44 L134 44 L126 132 L34 132Z" fill="#FFF8EE" stroke="#4B2E24" stroke-width="3" stroke-linejoin="round"/>
-          <path d="M31 112 L129 112 L126 132 L34 132Z" fill="#C3C99D" stroke="#4B2E24" stroke-width="3" stroke-linejoin="round"/>
-          <text x="80" y="82" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="900" font-size="18" fill="#4B2E24">doughlirious.</text>
-          <text x="80" y="96" text-anchor="middle" font-family="DM Sans, sans-serif" font-weight="700" font-size="6.5" letter-spacing="2" fill="#4B2E24">BAKERY &amp; EVENTS</text>
-        </svg>
-        <b>the tote.</b><span>for every sweet errand</span>
-      </div>
-      <div class="good">
-        <svg viewBox="0 0 160 140" aria-hidden="true">
-          <path d="M116 46 C140 46 140 92 116 92" fill="none" stroke="#4B2E24" stroke-width="9"/>
-          <path d="M116 46 C140 46 140 92 116 92" fill="none" stroke="#A9B07E" stroke-width="4"/>
-          <path d="M44 28 L116 28 L110 132 L50 132Z" fill="#A9B07E" stroke="#4B2E24" stroke-width="3" stroke-linejoin="round"/>
-          <rect x="40" y="18" width="80" height="14" rx="5" fill="#e8e2d6" stroke="#4B2E24" stroke-width="3"/>
-          <path d="M92 18 L98 2" stroke="#4B2E24" stroke-width="4" stroke-linecap="round"/>
-          <text x="80" y="90" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="900" font-size="30" fill="#FFF8EE">d.</text>
-        </svg>
-        <b>the tumbler.</b><span>sip something sweet</span>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- signup -->
 <style>
 .signup{background:var(--sage);text-align:center}
@@ -452,6 +426,7 @@ footer .script{font-size:clamp(32px,8vw,40px);margin:24px 0;color:var(--butter)}
     <div class="script">doughliriously good. freshly baked.</div>
     <nav class="flinks" aria-label="Footer">
       <a href="#bakeshop">The Bakeshop</a>
+      <a href="#order">Order</a>
       <a href="#gifting">Birdie Gifting</a>
       <a href="#events">Events</a>
       <a href="#inquire">Plan an event</a>
